@@ -18,4 +18,14 @@ function checkCountValue() {
     }
 }
 
+function resetCount() {
+    count = 0;
+    displayCount();
+    resetAlert();
+}
+
+function resetAlert(){
+    alert("Your Instagram followers have been reset to 0.");
+}
+
 
